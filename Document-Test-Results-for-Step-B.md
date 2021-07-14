@@ -12,7 +12,8 @@ curl: (56) Recv failure: Connection reset by peer
 
 Same error regardless of whether Dockerfile includes or excludes EXPOSE 3306  
 
-### Able to successfully access database server from command line and issue mysql commands
+### Able to successfully access database server and issue sql commands from command line in Google Cloud Shell Editor.
+Google Cloud Shell Editor is not the Docker container instance but at least it shows that there is no underlying database connection server issue.  
 ~/nodejs-api$ mysql -u root -p -h 34.126.172.116 -P 3306 -D b11_group4  
 Enter password:  
 mysql> show tables;  
