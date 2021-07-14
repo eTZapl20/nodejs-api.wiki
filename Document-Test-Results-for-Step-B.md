@@ -1,3 +1,4 @@
+### Error: (56) Recv failure: Connection reset bv peer
 Successfully built 690d6da58740  
 Successfully tagged nusmoney:latest  
 ~/nodejs-api$ docker run -d -p 8080:8080 nusmoney  
@@ -8,3 +9,16 @@ curl: (56) Recv failure: Connection reset by peer
 curl: (56) Recv failure: Connection reset by peer  
 ~/nodejs-api$ curl -i http://localhost:8080/users/by-user-id/  
 curl: (56) Recv failure: Connection reset by peer  
+
+### Able to successfully access database server from command line and issue mysql commands
+~/nodejs-api$ mysql -u root -p -h 34.126.172.116 -P 3306 -D b11_group4
+Enter password:
+ysql> show tables;
++----------------------+
+| Tables_in_b11_group4 |
++----------------------+
+| deposit_records      |
+| stock_records        |
+| users                |
++----------------------+
+3 rows in set (0.00 sec)
