@@ -6,3 +6,5 @@ Successfully tagged nusmoney:latest
 curl: (56) Recv failure: Connection reset by peer  
 ~/nodejs-api$ curl -i http://localhost:8080/  
 curl: (56) Recv failure: Connection reset by peer  
+~/nodejs-api$ curl -i http://localhost:8080/users/by-user-id/  
+curl: (56) Recv failure: Connection reset by peer  
